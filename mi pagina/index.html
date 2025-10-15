@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alecast Mantenimientos Bogotá</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Alecast Mantenimientos Bogotá</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#portafolio">Portafolio</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="banner">
+        <h2>Expertos en mantenimiento y reparación</h2>
+        <p>Tu aliado en soluciones técnicas confiables en Bogotá</p>
+        <button onclick="mostrarMensaje()">Contáctanos</button>
+    </section>
+
+    <section id="servicios" class="seccion">
+        <h2>Servicios</h2>
+        <div class="servicios-grid">
+            <div class="tarjeta">
+                <h3>Mantenimiento general</h3>
+                <p>Revisión completa de equipos eléctricos y mecánicos.</p>
+            </div>
+            <div class="tarjeta">
+                <h3>Reparaciones rápidas</h3>
+                <p>Soluciones efectivas para fallas domésticas o industriales.</p>
+            </div>
+            <div class="tarjeta">
+                <h3>Instalaciones</h3>
+                <p>Montaje de estructuras, cableado y ajustes personalizados.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portafolio" class="seccion">
+        <h2>Portafolio</h2>
+        <div class="portafolio-grid">
+            <img src="https://source.unsplash.com/400x300/?tools" alt="Trabajo 1">
+            <img src="https://source.unsplash.com/400x300/?repair" alt="Trabajo 2">
+            <img src="https://source.unsplash.com/400x300/?electric" alt="Trabajo 3">
+        </div>
+    </section>
+
+    <section id="contacto" class="seccion">
+        <h2>Contacto</h2>
+        <form id="formContacto">
+            <input type="text" id="nombre" placeholder="Tu nombre" required>
+            <input type="email" id="correo" placeholder="Tu correo" required>
+            <textarea id="mensaje" placeholder="Tu mensaje" required></textarea>
+            <button type="submit">Enviar mensaje</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Alecast Mantenimientos Bogotá - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
